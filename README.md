@@ -27,6 +27,18 @@ A Powerful Few-shot Voice Conversion and Text-to-Speech WebUI.<br><br>
 
 ---
 
+```bash
+cd ~/GPT-SoVITS
+bash start.sh
+```
+
+터미널에 이런 문장이 뜨면 성공:
+
+Running on local URL: http://0.0.0.0:9874
+
+👉 브라우저에서 http://localhost:9874
+ 접속하면 WebUI 바로 실행됩니다.
+
 ## Features:
 
 1. **Zero-shot TTS:** Input a 5-second vocal sample and experience instant text-to-speech conversion.
