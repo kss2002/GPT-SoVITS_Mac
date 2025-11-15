@@ -3,6 +3,24 @@
 <h1>GPT-SoVITS-WebUI</h1>
 A Powerful Few-shot Voice Conversion and Text-to-Speech WebUI.<br><br>
 
+</div>
+
+---
+
+```bash
+cd ~/GPT-SoVITS
+bash start.sh
+```
+
+터미널에 이런 문장이 뜨면 성공:
+
+Running on local URL: http://0.0.0.0:9874
+
+👉 브라우저에서 http://localhost:9874
+접속하면 WebUI 바로 실행됩니다.
+
+---
+
 [![madewithlove](https://img.shields.io/badge/made_with-%E2%9D%A4-red?style=for-the-badge&labelColor=orange)](https://github.com/RVC-Boss/GPT-SoVITS)
 
 <a href="https://trendshift.io/repositories/7033" target="_blank"><img src="https://trendshift.io/api/badge/repositories/7033" alt="RVC-Boss%2FGPT-SoVITS | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
@@ -23,22 +41,6 @@ A Powerful Few-shot Voice Conversion and Text-to-Speech WebUI.<br><br>
 
 **English** | [**中文简体**](./docs/cn/README.md) | [**日本語**](./docs/ja/README.md) | [**한국어**](./docs/ko/README.md) | [**Türkçe**](./docs/tr/README.md)
 
-</div>
-
----
-
-```bash
-cd ~/GPT-SoVITS
-bash start.sh
-```
-
-터미널에 이런 문장이 뜨면 성공:
-
-Running on local URL: http://0.0.0.0:9874
-
-👉 브라우저에서 http://localhost:9874
- 접속하면 WebUI 바로 실행됩니다.
-
 ## Features:
 
 1. **Zero-shot TTS:** Input a 5-second vocal sample and experience instant text-to-speech conversion.
@@ -58,7 +60,7 @@ https://github.com/RVC-Boss/GPT-SoVITS/assets/129054828/05bee1fa-bdd8-4d85-9350-
 **RTF(inference speed) of GPT-SoVITS v2 ProPlus**:
 0.028 tested in 4060Ti, 0.014 tested in 4090 (1400words~=4min, inference time is 3.36s), 0.526 in M4 CPU. You can test our [huggingface demo](https://lj1995-gpt-sovits-proplus.hf.space/) (half H200) to experience high-speed inference .
 
-请不要尬黑GPT-SoVITS推理速度慢，谢谢！
+请不要尬黑 GPT-SoVITS 推理速度慢，谢谢！
 
 **User guide: [简体中文](https://www.yuque.com/baicaigongchang1145haoyuangong/ib3g1e) | [English](https://rentry.co/GPT-SoVITS-guide#/)**
 
