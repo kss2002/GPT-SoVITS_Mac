@@ -19,6 +19,92 @@ Running on local URL: http://0.0.0.0:9874
 👉 브라우저에서 http://localhost:9874
 접속하면 WebUI 바로 실행됩니다.
 
+## macOS (Apple Silicon / Intel) – 터미널 설치 가이드
+
+아래 방법은 **터미널만 사용**하여 GPT-SoVITS를 설치하고 실행하는 최소 절차입니다.
+
+---
+
+### 1. Conda 환경 생성
+
+```bash
+conda create -n sovits python=3.10 -y
+conda activate sovits
+```
+
+---
+
+### 2. 프로젝트 클론
+
+```bash
+git clone https://github.com/RVC-Boss/GPT-SoVITS.git
+cd GPT-SoVITS
+```
+
+---
+
+### 3. 필수 시스템 패키지 설치 (macOS)
+
+```bash
+brew install ffmpeg cmake
+```
+
+> ffmpeg은 오디오 로딩/ASR 안정성을 위해 필수입니다.
+
+---
+
+### 4. Python 의존성 설치
+
+```bash
+pip install -r requirements.txt
+```
+
+추가 ASR(한국어 Whisper 기반) 사용 시:
+
+```bash
+pip install faster-whisper soundfile librosa
+```
+
+---
+
+### 5. WebUI 실행
+
+```bash
+python webui.py
+```
+
+정상 실행 시 아래와 같은 메시지가 출력됩니다:
+
+```
+Running on local URL: http://0.0.0.0:9874
+```
+
+브라우저에서 `http://localhost:9874` 접속
+
+---
+
+### 6. ASR 사용 시 주의사항
+
+* 중국어 ASR(FunASR)은 모델 다운로드 실패가 잦을 수 있음
+* 한국어 ASR은 **faster-whisper 기반**이며 별도 설치 필요
+* ASR 오류 발생 시 ModelScope 캐시 삭제 후 재시도
+
+```bash
+rm -rf ~/.cache/modelscope/*
+```
+
+---
+
+### 참고
+
+* pretrained_models 경고는 선택 모델 미존재 알림이며 실행에는 영향 없음
+* 학습 결과(모델, 로그)는 로컬 디스크에 저장되어 재실행 후에도 유지됨
+
+---
+
+이 가이드는 **macOS + 터미널 기준** 최소 안정 설치 절차입니다.
+
+
 ---
 
 [![madewithlove](https://img.shields.io/badge/made_with-%E2%9D%A4-red?style=for-the-badge&labelColor=orange)](https://github.com/RVC-Boss/GPT-SoVITS)
